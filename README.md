@@ -255,36 +255,9 @@ Help me create a new Artisan command with interactive prompts
 
 ## 🤝 Contributing
 
-We welcome contributions to SkillsForge! Here's how you can help:
+This repository is a collection of my own skills, not a general marketplace for third-party contributions.
 
-### Adding New Skills
-
-1. Fork the repository
-2. Create a new directory for your skill: `./your-skill-name/`
-3. Add your skill files and a `SKILL.md` documentation file
-4. Update `.claude-plugin/marketplace.json` with your skill entry
-5. Submit a pull request with a clear description
-
-### Skill Submission Checklist
-
-- [ ] Skill follows the [Claude Code plugin structure](https://docs.claude.com/docs/claude-code/plugins)
-- [ ] Includes clear documentation in `SKILL.md`
-- [ ] Tested locally with `/plugin install ./your-skill-name`
-- [ ] Added to marketplace.json with appropriate metadata
-- [ ] Follows semantic versioning (e.g., 1.0.0)
-
-### Reporting Issues
-
-Found a bug or have a feature request?
-
-1. Check existing [GitHub Issues](https://github.com/rawveg/skillsforge-marketplace/issues)
-2. Create a new issue with:
-   - Clear description of the problem
-   - Steps to reproduce
-   - Expected vs. actual behavior
-   - Claude Code version and environment details
-
----
+PRs containing skill contributions will not be accepted.
 
 ## 🔍 Managing the Marketplace
 
